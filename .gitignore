@@ -1,0 +1,4 @@
+.env
+/data/chart/*
+
+__pycache__/

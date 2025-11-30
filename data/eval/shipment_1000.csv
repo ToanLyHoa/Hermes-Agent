@@ -1,0 +1,1001 @@
+id,route,warehouse,delivery_time,delay_minutes,delay_reason,date
+982,Route A,WH3,3.9,0,,2025-10-30
+478,Route B,WH2,3.1,28,Staff Shortage,2025-10-30
+273,Route B,WH2,6.9,64,Mechanical Issue,2025-10-30
+811,Route B,WH3,4.2,0,,2025-10-30
+450,Route A,WH1,5.6,54,Mechanical Issue,2025-10-30
+577,Route D,WH2,3.2,0,,2025-10-30
+47,Route C,WH2,5.2,0,,2025-10-30
+981,Route C,WH2,3.8,0,,2025-10-30
+579,Route D,WH2,3.6,60,Traffic,2025-10-30
+854,Route D,WH3,3.9,21,Mechanical Issue,2025-10-30
+362,Route B,WH2,5.9,40,Traffic,2025-10-30
+421,Route D,WH2,6.9,9,Traffic,2025-10-30
+888,Route D,WH2,6.7,0,,2025-10-30
+82,Route D,WH1,4.4,35,Traffic,2025-10-30
+6,Route D,WH3,6.8,61,Weather,2025-10-30
+576,Route C,WH1,4.7,0,,2025-10-30
+671,Route C,WH2,4.1,0,,2025-10-30
+917,Route C,WH1,4.2,85,Traffic,2025-10-30
+410,Route C,WH2,4.0,57,Weather,2025-10-30
+372,Route C,WH1,4.1,12,Mechanical Issue,2025-10-30
+57,Route B,WH1,3.3,0,,2025-10-31
+534,Route C,WH3,4.4,16,Traffic,2025-10-31
+524,Route C,WH2,4.6,8,Weather,2025-10-31
+69,Route B,WH3,4.8,86,Mechanical Issue,2025-10-31
+74,Route D,WH3,6.9,0,,2025-10-31
+841,Route D,WH1,6.2,53,Weather,2025-10-31
+834,Route A,WH3,3.5,57,Mechanical Issue,2025-10-31
+789,Route D,WH1,4.4,60,Mechanical Issue,2025-10-31
+451,Route D,WH3,4.3,0,,2025-10-31
+795,Route B,WH1,5.4,58,Staff Shortage,2025-10-31
+550,Route A,WH2,6.1,0,,2025-10-31
+187,Route B,WH2,5.6,0,,2025-10-31
+987,Route D,WH2,6.2,78,Staff Shortage,2025-10-31
+145,Route D,WH3,3.4,0,,2025-10-31
+739,Route A,WH2,5.4,0,,2025-10-31
+378,Route B,WH2,6.1,0,,2025-10-31
+252,Route B,WH2,6.7,0,,2025-10-31
+886,Route D,WH2,3.7,66,Traffic,2025-10-31
+734,Route D,WH1,3.9,0,,2025-10-31
+16,Route C,WH2,6.6,69,Traffic,2025-10-31
+838,Route A,WH3,4.6,0,,2025-10-31
+342,Route D,WH3,3.1,0,,2025-10-31
+754,Route D,WH3,5.6,0,,2025-10-31
+757,Route B,WH3,4.6,43,Mechanical Issue,2025-10-31
+359,Route C,WH1,4.7,0,,2025-10-31
+985,Route D,WH1,3.8,57,Staff Shortage,2025-10-31
+143,Route D,WH2,4.9,39,Weather,2025-10-31
+820,Route D,WH2,5.6,0,,2025-10-31
+396,Route B,WH1,4.1,0,,2025-10-31
+505,Route A,WH3,6.7,58,Staff Shortage,2025-10-31
+114,Route A,WH1,6.0,63,Weather,2025-10-31
+836,Route A,WH3,5.6,54,Mechanical Issue,2025-10-31
+969,Route A,WH2,3.3,0,,2025-10-31
+970,Route A,WH1,6.3,0,,2025-10-31
+840,Route D,WH3,3.6,87,Weather,2025-10-31
+745,Route B,WH1,5.6,0,,2025-10-31
+231,Route C,WH1,5.6,34,Traffic,2025-10-31
+328,Route C,WH2,3.6,42,Mechanical Issue,2025-10-31
+707,Route B,WH1,6.7,13,Traffic,2025-10-31
+940,Route D,WH1,6.6,45,Traffic,2025-10-31
+760,Route C,WH3,6.2,0,,2025-10-31
+613,Route D,WH1,6.0,36,Staff Shortage,2025-10-31
+284,Route B,WH2,4.2,0,,2025-11-01
+711,Route D,WH3,6.0,0,,2025-11-01
+275,Route D,WH3,6.9,0,,2025-11-01
+482,Route B,WH2,3.9,0,,2025-11-01
+202,Route C,WH3,4.9,19,Traffic,2025-11-01
+965,Route A,WH2,6.0,42,Staff Shortage,2025-11-01
+859,Route C,WH3,5.9,0,,2025-11-01
+418,Route A,WH2,3.3,27,Mechanical Issue,2025-11-01
+532,Route C,WH3,3.4,8,Traffic,2025-11-01
+280,Route C,WH3,4.6,43,Weather,2025-11-01
+4,Route D,WH3,4.3,36,Staff Shortage,2025-11-01
+427,Route D,WH3,7.0,0,,2025-11-01
+998,Route A,WH3,5.0,0,,2025-11-01
+92,Route A,WH2,5.0,32,Weather,2025-11-01
+375,Route A,WH3,3.1,67,Staff Shortage,2025-11-01
+126,Route C,WH1,3.8,0,,2025-11-01
+749,Route D,WH1,3.1,0,,2025-11-01
+542,Route D,WH3,3.2,87,Staff Shortage,2025-11-01
+977,Route B,WH2,5.9,0,,2025-11-01
+26,Route C,WH3,4.8,86,Staff Shortage,2025-11-01
+531,Route B,WH1,5.0,0,,2025-11-01
+314,Route C,WH2,4.3,22,Traffic,2025-11-01
+466,Route D,WH3,3.8,46,Staff Shortage,2025-11-01
+441,Route C,WH1,6.1,58,Staff Shortage,2025-11-01
+111,Route C,WH2,5.8,79,Traffic,2025-11-01
+536,Route C,WH3,6.2,0,,2025-11-01
+19,Route A,WH1,3.3,0,,2025-11-01
+489,Route A,WH2,4.0,0,,2025-11-01
+245,Route D,WH1,3.1,5,Staff Shortage,2025-11-01
+828,Route A,WH2,6.4,73,Weather,2025-11-01
+206,Route B,WH1,6.2,0,,2025-11-01
+46,Route C,WH3,5.0,68,Mechanical Issue,2025-11-01
+259,Route B,WH2,6.9,0,,2025-11-01
+365,Route D,WH3,3.8,72,Staff Shortage,2025-11-01
+286,Route A,WH2,4.3,82,Weather,2025-11-01
+260,Route D,WH1,5.2,75,Mechanical Issue,2025-11-01
+225,Route A,WH2,4.0,0,,2025-11-01
+348,Route C,WH3,3.1,60,Mechanical Issue,2025-11-01
+763,Route D,WH3,3.7,22,Mechanical Issue,2025-11-02
+464,Route A,WH1,3.7,0,,2025-11-02
+369,Route D,WH2,6.1,0,,2025-11-02
+989,Route C,WH3,5.5,28,Traffic,2025-11-02
+271,Route A,WH2,4.9,72,Weather,2025-11-02
+246,Route B,WH2,6.7,64,Traffic,2025-11-02
+276,Route D,WH2,6.2,0,,2025-11-02
+389,Route C,WH3,5.5,0,,2025-11-02
+845,Route D,WH2,6.8,70,Traffic,2025-11-02
+903,Route D,WH3,7.0,0,,2025-11-02
+229,Route B,WH2,5.9,0,,2025-11-02
+660,Route D,WH3,5.0,0,,2025-11-02
+156,Route A,WH3,7.0,42,Staff Shortage,2025-11-02
+291,Route A,WH1,5.8,0,,2025-11-02
+343,Route A,WH1,6.7,27,Traffic,2025-11-02
+479,Route D,WH3,3.2,0,,2025-11-02
+847,Route D,WH3,6.9,0,,2025-11-02
+73,Route B,WH1,3.9,0,,2025-11-02
+317,Route C,WH1,3.8,0,,2025-11-02
+750,Route D,WH2,4.5,0,,2025-11-02
+843,Route C,WH1,3.1,59,Weather,2025-11-02
+113,Route A,WH3,6.6,0,,2025-11-02
+83,Route B,WH1,3.5,40,Staff Shortage,2025-11-02
+813,Route D,WH2,5.7,58,Mechanical Issue,2025-11-02
+189,Route B,WH3,3.1,0,,2025-11-02
+240,Route A,WH3,5.7,58,Mechanical Issue,2025-11-02
+508,Route C,WH2,3.0,0,,2025-11-02
+312,Route C,WH3,5.4,29,Traffic,2025-11-02
+949,Route D,WH1,4.0,0,,2025-11-02
+407,Route D,WH2,3.5,0,,2025-11-02
+695,Route D,WH2,6.8,23,Mechanical Issue,2025-11-03
+36,Route B,WH3,3.9,0,,2025-11-03
+624,Route D,WH2,5.3,78,Staff Shortage,2025-11-03
+647,Route B,WH3,4.0,0,,2025-11-03
+947,Route B,WH1,3.0,0,,2025-11-03
+495,Route A,WH2,6.5,32,Weather,2025-11-03
+415,Route D,WH2,3.2,54,Mechanical Issue,2025-11-03
+239,Route D,WH2,4.6,36,Weather,2025-11-03
+25,Route A,WH1,4.8,32,Traffic,2025-11-03
+921,Route B,WH2,6.7,0,,2025-11-03
+873,Route B,WH1,5.1,39,Mechanical Issue,2025-11-03
+569,Route C,WH2,6.1,0,,2025-11-03
+848,Route D,WH1,5.5,0,,2025-11-03
+387,Route D,WH2,6.4,39,Mechanical Issue,2025-11-03
+177,Route C,WH2,6.7,39,Weather,2025-11-03
+679,Route C,WH2,3.9,0,,2025-11-03
+96,Route B,WH1,4.4,0,,2025-11-03
+979,Route A,WH1,3.9,0,,2025-11-03
+896,Route C,WH1,6.9,19,Weather,2025-11-03
+691,Route B,WH3,5.8,67,Mechanical Issue,2025-11-03
+812,Route A,WH3,5.8,0,,2025-11-03
+701,Route A,WH3,3.5,0,,2025-11-03
+476,Route C,WH1,4.3,0,,2025-11-03
+304,Route B,WH1,4.1,0,,2025-11-03
+295,Route C,WH3,6.6,0,,2025-11-03
+762,Route B,WH2,3.4,72,Weather,2025-11-03
+824,Route B,WH2,5.9,0,,2025-11-03
+519,Route D,WH2,3.1,0,,2025-11-03
+619,Route D,WH3,4.5,22,Mechanical Issue,2025-11-03
+830,Route C,WH2,6.1,36,Staff Shortage,2025-11-03
+769,Route C,WH3,6.5,72,Mechanical Issue,2025-11-03
+483,Route A,WH1,4.1,0,,2025-11-03
+210,Route A,WH3,5.7,17,Staff Shortage,2025-11-03
+735,Route D,WH3,3.7,0,,2025-11-03
+630,Route B,WH1,3.1,73,Staff Shortage,2025-11-03
+379,Route C,WH2,3.2,0,,2025-11-04
+699,Route A,WH1,5.4,0,,2025-11-04
+287,Route C,WH1,6.6,85,Weather,2025-11-04
+816,Route B,WH1,6.6,30,Staff Shortage,2025-11-04
+876,Route C,WH1,5.2,71,Weather,2025-11-04
+242,Route B,WH3,4.1,0,,2025-11-04
+226,Route D,WH1,3.1,0,,2025-11-04
+248,Route D,WH1,6.0,0,,2025-11-04
+783,Route D,WH1,3.9,70,Traffic,2025-11-04
+809,Route B,WH3,4.9,6,Mechanical Issue,2025-11-04
+733,Route A,WH3,4.9,68,Mechanical Issue,2025-11-04
+290,Route A,WH1,5.5,46,Traffic,2025-11-04
+529,Route A,WH3,3.3,38,Mechanical Issue,2025-11-04
+484,Route C,WH1,5.0,0,,2025-11-04
+364,Route A,WH2,6.7,0,,2025-11-04
+288,Route A,WH1,3.1,0,,2025-11-04
+116,Route B,WH3,4.8,0,,2025-11-04
+620,Route D,WH1,5.0,16,Staff Shortage,2025-11-04
+310,Route C,WH1,5.9,54,Weather,2025-11-04
+951,Route A,WH1,5.5,25,Mechanical Issue,2025-11-04
+39,Route B,WH1,3.9,0,,2025-11-04
+714,Route A,WH3,4.8,0,,2025-11-04
+959,Route A,WH1,5.6,0,,2025-11-04
+616,Route A,WH2,3.7,9,Mechanical Issue,2025-11-04
+430,Route B,WH1,5.9,43,Traffic,2025-11-04
+727,Route D,WH3,5.8,80,Staff Shortage,2025-11-04
+928,Route A,WH2,4.4,71,Traffic,2025-11-04
+650,Route D,WH1,6.9,0,,2025-11-04
+537,Route A,WH3,5.6,0,,2025-11-04
+238,Route D,WH1,6.1,16,Staff Shortage,2025-11-04
+510,Route A,WH2,6.1,0,,2025-11-04
+402,Route C,WH2,3.0,0,,2025-11-04
+604,Route A,WH1,4.9,0,,2025-11-04
+301,Route A,WH2,6.7,45,Mechanical Issue,2025-11-04
+371,Route A,WH2,5.9,62,Staff Shortage,2025-11-04
+514,Route A,WH3,3.1,0,,2025-11-05
+686,Route B,WH2,6.8,50,Staff Shortage,2025-11-05
+20,Route C,WH1,4.3,64,Mechanical Issue,2025-11-05
+95,Route A,WH1,6.5,0,,2025-11-05
+309,Route B,WH1,4.5,65,Traffic,2025-11-05
+347,Route D,WH3,4.4,26,Traffic,2025-11-05
+99,Route C,WH3,3.6,58,Traffic,2025-11-05
+895,Route A,WH1,6.0,0,,2025-11-05
+15,Route A,WH2,3.1,0,,2025-11-05
+491,Route B,WH2,6.8,60,Traffic,2025-11-05
+447,Route C,WH2,3.6,0,,2025-11-05
+53,Route B,WH1,6.3,0,,2025-11-05
+289,Route C,WH2,3.2,44,Traffic,2025-11-05
+736,Route A,WH2,4.3,20,Traffic,2025-11-05
+223,Route B,WH2,3.4,21,Traffic,2025-11-05
+313,Route B,WH1,4.5,0,,2025-11-05
+398,Route D,WH2,5.4,0,,2025-11-05
+683,Route D,WH2,6.9,74,Mechanical Issue,2025-11-05
+318,Route D,WH1,6.0,5,Weather,2025-11-05
+708,Route B,WH3,6.7,63,Mechanical Issue,2025-11-05
+520,Route D,WH1,3.6,83,Mechanical Issue,2025-11-05
+788,Route D,WH3,3.2,43,Mechanical Issue,2025-11-05
+474,Route B,WH1,6.4,78,Traffic,2025-11-05
+85,Route C,WH2,3.7,0,,2025-11-05
+580,Route C,WH2,3.9,0,,2025-11-05
+718,Route A,WH3,3.3,0,,2025-11-05
+930,Route B,WH2,4.7,41,Staff Shortage,2025-11-05
+363,Route A,WH1,3.3,78,Mechanical Issue,2025-11-05
+62,Route C,WH2,3.8,0,,2025-11-05
+414,Route D,WH3,4.4,0,,2025-11-05
+98,Route C,WH3,3.7,79,Staff Shortage,2025-11-05
+922,Route C,WH2,5.5,22,Mechanical Issue,2025-11-05
+974,Route B,WH2,4.3,88,Mechanical Issue,2025-11-05
+586,Route A,WH1,4.4,0,,2025-11-05
+80,Route C,WH2,5.0,35,Staff Shortage,2025-11-05
+429,Route C,WH3,4.4,76,Staff Shortage,2025-11-05
+874,Route C,WH2,6.2,0,,2025-11-05
+800,Route C,WH2,3.3,0,,2025-11-05
+406,Route C,WH1,6.8,13,Traffic,2025-11-05
+768,Route A,WH3,3.5,0,,2025-11-05
+899,Route C,WH1,3.5,16,Traffic,2025-11-05
+654,Route B,WH1,3.7,81,Mechanical Issue,2025-11-06
+153,Route C,WH3,5.2,25,Staff Shortage,2025-11-06
+336,Route C,WH2,4.3,0,,2025-11-06
+89,Route B,WH2,3.1,0,,2025-11-06
+40,Route C,WH1,5.9,72,Weather,2025-11-06
+355,Route C,WH2,4.4,0,,2025-11-06
+810,Route B,WH3,4.2,0,,2025-11-06
+23,Route B,WH2,3.9,55,Mechanical Issue,2025-11-06
+277,Route C,WH2,3.6,82,Weather,2025-11-06
+573,Route A,WH2,5.2,0,,2025-11-06
+721,Route A,WH3,4.5,52,Staff Shortage,2025-11-06
+443,Route B,WH3,4.6,0,,2025-11-06
+543,Route A,WH1,5.8,0,,2025-11-06
+106,Route C,WH1,6.9,47,Mechanical Issue,2025-11-06
+38,Route A,WH3,6.8,0,,2025-11-06
+27,Route D,WH1,4.4,0,,2025-11-06
+690,Route D,WH3,6.9,0,,2025-11-06
+511,Route B,WH3,4.2,0,,2025-11-06
+924,Route C,WH1,6.9,0,,2025-11-06
+617,Route D,WH3,3.2,0,,2025-11-06
+148,Route C,WH1,6.0,0,,2025-11-06
+129,Route C,WH1,4.8,0,,2025-11-06
+127,Route B,WH1,6.9,68,Traffic,2025-11-06
+100,Route B,WH1,4.5,63,Mechanical Issue,2025-11-06
+516,Route A,WH1,6.1,38,Weather,2025-11-06
+960,Route B,WH3,4.4,72,Mechanical Issue,2025-11-06
+729,Route C,WH2,6.4,11,Traffic,2025-11-07
+730,Route B,WH2,4.2,0,,2025-11-07
+913,Route C,WH2,6.6,0,,2025-11-07
+349,Route C,WH2,4.1,0,,2025-11-07
+412,Route B,WH1,3.9,0,,2025-11-07
+850,Route A,WH3,5.5,0,,2025-11-07
+360,Route C,WH2,3.4,26,Staff Shortage,2025-11-07
+493,Route B,WH3,3.5,52,Weather,2025-11-07
+533,Route B,WH2,3.1,0,,2025-11-07
+666,Route A,WH3,4.1,26,Weather,2025-11-07
+326,Route D,WH1,5.9,50,Traffic,2025-11-07
+740,Route D,WH3,3.1,0,,2025-11-07
+751,Route C,WH1,4.1,40,Mechanical Issue,2025-11-07
+649,Route B,WH3,3.4,63,Traffic,2025-11-07
+603,Route A,WH3,3.5,23,Traffic,2025-11-07
+254,Route D,WH3,4.4,85,Staff Shortage,2025-11-07
+419,Route D,WH3,6.1,68,Mechanical Issue,2025-11-07
+144,Route C,WH3,3.5,0,,2025-11-07
+628,Route A,WH3,6.1,46,Traffic,2025-11-07
+294,Route D,WH1,3.0,76,Staff Shortage,2025-11-07
+938,Route D,WH2,3.7,0,,2025-11-07
+638,Route C,WH1,6.5,29,Mechanical Issue,2025-11-07
+674,Route D,WH1,3.5,64,Mechanical Issue,2025-11-07
+282,Route C,WH1,6.4,68,Staff Shortage,2025-11-07
+779,Route B,WH1,5.2,22,Staff Shortage,2025-11-07
+633,Route B,WH3,3.6,0,,2025-11-07
+444,Route B,WH3,6.0,0,,2025-11-07
+209,Route A,WH3,4.8,87,Mechanical Issue,2025-11-07
+939,Route A,WH3,3.9,0,,2025-11-07
+559,Route B,WH1,5.3,0,,2025-11-07
+728,Route A,WH3,5.4,10,Staff Shortage,2025-11-07
+184,Route A,WH2,4.4,0,,2025-11-07
+513,Route A,WH1,6.0,0,,2025-11-08
+631,Route D,WH1,5.1,85,Mechanical Issue,2025-11-08
+994,Route C,WH3,3.5,59,Traffic,2025-11-08
+950,Route B,WH2,7.0,0,,2025-11-08
+923,Route A,WH2,3.2,0,,2025-11-08
+704,Route C,WH2,6.5,0,,2025-11-08
+265,Route D,WH1,4.2,0,,2025-11-08
+557,Route A,WH2,6.8,0,,2025-11-08
+501,Route C,WH3,4.6,46,Traffic,2025-11-08
+269,Route C,WH2,6.0,0,,2025-11-08
+653,Route B,WH3,3.2,0,,2025-11-08
+986,Route B,WH1,5.9,42,Weather,2025-11-08
+213,Route A,WH1,6.9,0,,2025-11-08
+197,Route A,WH3,6.3,0,,2025-11-08
+565,Route D,WH1,4.9,0,,2025-11-08
+784,Route C,WH3,5.9,89,Staff Shortage,2025-11-08
+887,Route B,WH3,4.0,0,,2025-11-08
+500,Route B,WH1,4.6,62,Mechanical Issue,2025-11-08
+685,Route D,WH2,3.6,0,,2025-11-08
+592,Route B,WH1,6.7,13,Staff Shortage,2025-11-08
+42,Route C,WH3,6.7,0,,2025-11-08
+792,Route D,WH1,6.5,0,,2025-11-08
+320,Route D,WH3,4.4,0,,2025-11-08
+954,Route B,WH1,3.0,73,Traffic,2025-11-08
+499,Route B,WH1,6.6,65,Mechanical Issue,2025-11-08
+651,Route B,WH2,5.5,0,,2025-11-08
+517,Route B,WH2,6.8,38,Weather,2025-11-08
+621,Route B,WH1,3.8,0,,2025-11-08
+572,Route C,WH2,5.5,0,,2025-11-08
+59,Route B,WH1,4.0,7,Staff Shortage,2025-11-08
+125,Route B,WH2,6.8,61,Mechanical Issue,2025-11-08
+622,Route B,WH3,3.5,55,Traffic,2025-11-08
+458,Route D,WH2,4.8,0,,2025-11-08
+178,Route A,WH3,5.0,0,,2025-11-08
+905,Route A,WH1,4.5,88,Weather,2025-11-08
+84,Route B,WH3,3.1,13,Staff Shortage,2025-11-08
+589,Route C,WH2,4.0,0,,2025-11-08
+791,Route B,WH3,6.5,0,,2025-11-08
+655,Route B,WH1,6.4,0,,2025-11-09
+195,Route B,WH3,5.0,0,,2025-11-09
+224,Route C,WH1,6.3,54,Traffic,2025-11-09
+131,Route D,WH2,6.7,0,,2025-11-09
+837,Route A,WH2,4.1,0,,2025-11-09
+487,Route D,WH1,3.1,0,,2025-11-09
+561,Route B,WH2,3.7,28,Weather,2025-11-09
+205,Route C,WH3,4.7,0,,2025-11-09
+142,Route D,WH2,6.6,0,,2025-11-09
+976,Route D,WH2,4.0,35,Mechanical Issue,2025-11-09
+723,Route A,WH1,3.1,42,Weather,2025-11-09
+146,Route B,WH2,6.3,0,,2025-11-09
+521,Route A,WH1,3.6,0,,2025-11-09
+833,Route B,WH3,3.9,0,,2025-11-09
+826,Route C,WH3,6.3,61,Mechanical Issue,2025-11-09
+582,Route A,WH2,6.1,0,,2025-11-09
+583,Route C,WH1,3.4,0,,2025-11-09
+163,Route B,WH3,4.1,0,,2025-11-09
+656,Route A,WH1,6.6,0,,2025-11-09
+914,Route B,WH1,4.2,9,Mechanical Issue,2025-11-09
+390,Route B,WH3,4.6,8,Mechanical Issue,2025-11-09
+937,Route C,WH2,4.7,56,Mechanical Issue,2025-11-09
+712,Route A,WH1,4.7,0,,2025-11-09
+490,Route A,WH2,4.5,0,,2025-11-09
+663,Route D,WH2,5.8,0,,2025-11-09
+332,Route C,WH1,3.3,30,Weather,2025-11-09
+383,Route D,WH3,4.0,0,,2025-11-09
+867,Route A,WH1,6.3,0,,2025-11-09
+626,Route B,WH2,6.2,41,Traffic,2025-11-09
+193,Route A,WH2,3.5,50,Traffic,2025-11-09
+212,Route B,WH1,6.7,0,,2025-11-10
+176,Route D,WH3,5.9,14,Staff Shortage,2025-11-10
+581,Route C,WH3,3.0,39,Mechanical Issue,2025-11-10
+302,Route B,WH1,3.8,87,Weather,2025-11-10
+341,Route B,WH3,3.1,45,Traffic,2025-11-10
+21,Route B,WH3,5.7,13,Staff Shortage,2025-11-10
+103,Route B,WH1,6.8,0,,2025-11-10
+325,Route B,WH2,3.8,54,Mechanical Issue,2025-11-10
+257,Route B,WH3,3.6,9,Weather,2025-11-10
+7,Route D,WH1,6.5,0,,2025-11-10
+385,Route D,WH3,4.3,0,,2025-11-10
+618,Route B,WH3,4.1,0,,2025-11-10
+627,Route B,WH1,6.9,18,Weather,2025-11-10
+166,Route B,WH3,5.9,0,,2025-11-10
+953,Route B,WH1,4.3,53,Weather,2025-11-10
+386,Route A,WH2,5.6,0,,2025-11-10
+79,Route B,WH3,4.6,16,Staff Shortage,2025-11-10
+58,Route B,WH2,6.9,0,,2025-11-10
+374,Route D,WH1,4.0,0,,2025-11-10
+28,Route B,WH2,3.3,0,,2025-11-10
+324,Route B,WH2,4.2,0,,2025-11-10
+180,Route A,WH2,3.5,38,Weather,2025-11-10
+465,Route D,WH3,4.9,0,,2025-11-10
+227,Route B,WH2,4.6,0,,2025-11-10
+591,Route B,WH3,3.9,0,,2025-11-10
+648,Route B,WH1,3.5,14,Staff Shortage,2025-11-10
+790,Route A,WH2,3.9,0,,2025-11-10
+279,Route B,WH1,3.5,0,,2025-11-10
+351,Route B,WH3,4.6,0,,2025-11-11
+160,Route A,WH1,4.5,79,Mechanical Issue,2025-11-11
+785,Route A,WH3,3.3,34,Staff Shortage,2025-11-11
+676,Route C,WH3,4.5,0,,2025-11-11
+60,Route B,WH3,3.3,6,Traffic,2025-11-11
+216,Route C,WH1,4.6,0,,2025-11-11
+340,Route C,WH2,4.8,11,Mechanical Issue,2025-11-11
+678,Route B,WH1,5.3,0,,2025-11-11
+97,Route A,WH3,5.7,0,,2025-11-11
+964,Route B,WH1,6.6,0,,2025-11-11
+595,Route A,WH3,3.5,0,,2025-11-11
+382,Route C,WH3,3.4,0,,2025-11-11
+539,Route A,WH3,3.7,0,,2025-11-11
+356,Route D,WH1,6.1,49,Staff Shortage,2025-11-11
+882,Route A,WH3,3.1,0,,2025-11-11
+264,Route D,WH3,5.8,73,Mechanical Issue,2025-11-11
+995,Route C,WH1,4.3,0,,2025-11-11
+593,Route A,WH1,4.0,76,Traffic,2025-11-11
+687,Route D,WH3,6.8,42,Traffic,2025-11-11
+272,Route B,WH2,4.3,5,Weather,2025-11-11
+170,Route A,WH2,6.7,0,,2025-11-11
+611,Route B,WH1,4.8,20,Mechanical Issue,2025-11-11
+875,Route D,WH1,6.9,62,Traffic,2025-11-11
+693,Route D,WH3,4.7,0,,2025-11-11
+696,Route D,WH1,7.0,45,Staff Shortage,2025-11-11
+299,Route B,WH2,3.1,0,,2025-11-11
+54,Route A,WH1,6.1,0,,2025-11-11
+697,Route C,WH3,4.5,80,Mechanical Issue,2025-11-11
+906,Route B,WH2,3.4,60,Mechanical Issue,2025-11-11
+871,Route C,WH3,4.5,83,Staff Shortage,2025-11-11
+431,Route A,WH3,3.9,60,Staff Shortage,2025-11-11
+158,Route A,WH2,6.5,86,Weather,2025-11-11
+117,Route D,WH2,4.7,0,,2025-11-11
+713,Route D,WH1,6.7,85,Staff Shortage,2025-11-11
+472,Route B,WH3,4.5,0,,2025-11-11
+237,Route A,WH3,5.3,82,Traffic,2025-11-11
+957,Route C,WH3,5.8,0,,2025-11-12
+842,Route D,WH2,3.2,79,Mechanical Issue,2025-11-12
+32,Route A,WH1,4.5,53,Weather,2025-11-12
+2,Route A,WH1,5.7,81,Staff Shortage,2025-11-12
+105,Route D,WH3,5.8,24,Traffic,2025-11-12
+525,Route D,WH1,3.6,37,Weather,2025-11-12
+796,Route C,WH3,4.5,23,Mechanical Issue,2025-11-12
+560,Route D,WH1,6.2,20,Weather,2025-11-12
+416,Route B,WH3,4.8,0,,2025-11-12
+494,Route A,WH2,4.7,22,Staff Shortage,2025-11-12
+725,Route C,WH3,3.9,75,Traffic,2025-11-12
+865,Route A,WH2,6.8,0,,2025-11-12
+607,Route D,WH2,3.6,38,Mechanical Issue,2025-11-12
+996,Route A,WH2,4.4,40,Traffic,2025-11-12
+849,Route C,WH3,3.7,65,Traffic,2025-11-12
+753,Route A,WH1,3.4,0,,2025-11-12
+311,Route B,WH2,5.5,0,,2025-11-12
+121,Route A,WH1,4.1,51,Staff Shortage,2025-11-12
+807,Route C,WH2,6.9,0,,2025-11-12
+945,Route B,WH3,6.7,89,Traffic,2025-11-12
+851,Route B,WH3,5.5,0,,2025-11-12
+22,Route B,WH2,3.2,36,Traffic,2025-11-12
+641,Route B,WH1,3.9,0,,2025-11-12
+141,Route D,WH1,7.0,0,,2025-11-12
+256,Route C,WH2,6.4,73,Mechanical Issue,2025-11-12
+929,Route A,WH1,4.1,0,,2025-11-12
+473,Route B,WH3,4.6,45,Weather,2025-11-12
+958,Route B,WH1,5.6,21,Staff Shortage,2025-11-12
+681,Route A,WH2,3.4,0,,2025-11-12
+17,Route D,WH1,4.6,84,Mechanical Issue,2025-11-12
+602,Route C,WH2,3.6,42,Staff Shortage,2025-11-12
+395,Route C,WH3,5.5,0,,2025-11-12
+222,Route C,WH3,5.9,37,Staff Shortage,2025-11-12
+652,Route A,WH3,4.1,0,,2025-11-12
+509,Route B,WH2,7.0,18,Staff Shortage,2025-11-12
+405,Route C,WH1,4.8,89,Weather,2025-11-12
+879,Route A,WH3,6.0,58,Mechanical Issue,2025-11-12
+540,Route C,WH1,5.7,57,Weather,2025-11-12
+682,Route C,WH1,4.0,0,,2025-11-12
+863,Route D,WH3,5.3,16,Traffic,2025-11-13
+566,Route D,WH2,5.2,0,,2025-11-13
+898,Route B,WH1,3.1,17,Staff Shortage,2025-11-13
+409,Route C,WH1,3.8,0,,2025-11-13
+93,Route B,WH1,6.4,0,,2025-11-13
+12,Route B,WH2,5.8,40,Traffic,2025-11-13
+596,Route C,WH3,6.5,0,,2025-11-13
+694,Route D,WH1,5.2,61,Weather,2025-11-13
+41,Route B,WH1,3.9,0,,2025-11-13
+181,Route B,WH1,5.4,0,,2025-11-13
+893,Route B,WH1,3.2,64,Weather,2025-11-13
+748,Route C,WH1,4.3,20,Traffic,2025-11-13
+190,Route C,WH2,7.0,74,Weather,2025-11-13
+755,Route C,WH2,3.9,0,,2025-11-13
+151,Route C,WH3,4.8,0,,2025-11-13
+303,Route C,WH1,6.0,19,Staff Shortage,2025-11-13
+446,Route D,WH1,3.4,0,,2025-11-13
+66,Route A,WH1,5.4,68,Weather,2025-11-13
+614,Route B,WH1,6.0,0,,2025-11-14
+635,Route A,WH1,3.1,34,Mechanical Issue,2025-11-14
+932,Route A,WH3,5.6,0,,2025-11-14
+658,Route D,WH2,3.6,37,Mechanical Issue,2025-11-14
+770,Route A,WH1,4.1,0,,2025-11-14
+203,Route D,WH1,5.2,0,,2025-11-14
+530,Route B,WH3,4.9,0,,2025-11-14
+445,Route B,WH1,5.7,0,,2025-11-14
+357,Route B,WH3,3.2,0,,2025-11-14
+413,Route D,WH2,6.8,64,Mechanical Issue,2025-11-14
+717,Route B,WH1,5.2,0,,2025-11-14
+719,Route C,WH1,5.2,0,,2025-11-14
+397,Route D,WH2,3.2,75,Weather,2025-11-14
+64,Route C,WH3,3.7,52,Traffic,2025-11-14
+548,Route A,WH2,6.5,62,Mechanical Issue,2025-11-14
+76,Route C,WH2,5.0,8,Staff Shortage,2025-11-14
+584,Route D,WH1,4.7,0,,2025-11-14
+171,Route D,WH1,3.9,10,Mechanical Issue,2025-11-14
+642,Route C,WH2,4.6,32,Mechanical Issue,2025-11-14
+435,Route D,WH2,3.2,14,Weather,2025-11-14
+292,Route A,WH2,4.2,55,Weather,2025-11-14
+1,Route D,WH2,4.6,85,Mechanical Issue,2025-11-14
+436,Route B,WH1,5.4,0,,2025-11-14
+72,Route D,WH1,7.0,65,Traffic,2025-11-14
+403,Route A,WH1,3.6,0,,2025-11-14
+5,Route A,WH2,3.8,54,Staff Shortage,2025-11-14
+442,Route A,WH1,6.2,0,,2025-11-14
+868,Route C,WH2,3.8,55,Mechanical Issue,2025-11-14
+327,Route D,WH1,3.2,34,Staff Shortage,2025-11-14
+196,Route D,WH3,3.7,0,,2025-11-14
+773,Route C,WH1,5.7,23,Weather,2025-11-14
+228,Route A,WH1,6.1,46,Mechanical Issue,2025-11-14
+78,Route C,WH1,3.3,0,,2025-11-14
+973,Route D,WH3,6.9,58,Traffic,2025-11-14
+646,Route B,WH3,5.0,0,,2025-11-14
+744,Route A,WH1,4.4,0,,2025-11-14
+594,Route B,WH3,6.6,70,Mechanical Issue,2025-11-14
+575,Route D,WH1,6.2,66,Traffic,2025-11-15
+102,Route D,WH3,5.6,31,Weather,2025-11-15
+801,Route D,WH3,7.0,0,,2025-11-15
+101,Route D,WH2,5.9,0,,2025-11-15
+45,Route D,WH3,5.7,71,Mechanical Issue,2025-11-15
+8,Route B,WH2,5.5,90,Mechanical Issue,2025-11-15
+463,Route A,WH2,3.9,25,Staff Shortage,2025-11-15
+230,Route C,WH3,3.1,64,Weather,2025-11-15
+9,Route D,WH1,5.3,0,,2025-11-15
+562,Route D,WH3,4.8,0,,2025-11-15
+846,Route B,WH1,3.4,47,Mechanical Issue,2025-11-15
+423,Route A,WH2,6.9,48,Mechanical Issue,2025-11-15
+554,Route D,WH2,4.0,0,,2025-11-15
+541,Route C,WH2,4.3,0,,2025-11-15
+972,Route C,WH2,4.2,0,,2025-11-15
+400,Route C,WH3,5.3,0,,2025-11-15
+794,Route D,WH2,4.1,0,,2025-11-15
+139,Route B,WH1,4.5,0,,2025-11-15
+518,Route A,WH1,3.5,0,,2025-11-15
+134,Route D,WH2,3.7,0,,2025-11-15
+199,Route A,WH1,3.9,0,,2025-11-15
+394,Route D,WH3,3.2,0,,2025-11-15
+883,Route A,WH1,3.8,0,,2025-11-15
+71,Route D,WH3,6.8,35,Mechanical Issue,2025-11-15
+774,Route D,WH2,4.6,0,,2025-11-15
+449,Route C,WH3,3.1,90,Mechanical Issue,2025-11-15
+991,Route B,WH3,3.4,0,,2025-11-15
+337,Route B,WH2,7.0,69,Mechanical Issue,2025-11-15
+933,Route A,WH2,7.0,6,Weather,2025-11-15
+376,Route A,WH2,5.4,12,Weather,2025-11-15
+815,Route D,WH3,4.1,0,,2025-11-15
+107,Route B,WH2,4.5,0,,2025-11-15
+52,Route C,WH3,6.0,0,,2025-11-15
+338,Route D,WH1,4.8,73,Staff Shortage,2025-11-15
+546,Route A,WH1,5.6,15,Weather,2025-11-15
+370,Route B,WH1,4.4,0,,2025-11-15
+934,Route D,WH3,5.8,63,Staff Shortage,2025-11-15
+453,Route C,WH1,4.6,0,,2025-11-15
+255,Route C,WH2,6.6,0,,2025-11-15
+138,Route C,WH3,4.9,0,,2025-11-15
+781,Route A,WH1,4.9,0,,2025-11-15
+330,Route A,WH3,5.6,13,Traffic,2025-11-16
+232,Route C,WH3,4.2,24,Traffic,2025-11-16
+839,Route A,WH3,6.3,59,Staff Shortage,2025-11-16
+855,Route C,WH3,4.7,0,,2025-11-16
+793,Route D,WH2,6.7,48,Traffic,2025-11-16
+662,Route C,WH1,3.0,36,Traffic,2025-11-16
+689,Route C,WH3,5.9,44,Weather,2025-11-16
+399,Route D,WH2,4.7,0,,2025-11-16
+764,Route C,WH3,4.7,0,,2025-11-16
+323,Route B,WH1,5.8,0,,2025-11-16
+772,Route C,WH2,3.5,0,,2025-11-16
+94,Route D,WH1,4.6,0,,2025-11-16
+329,Route D,WH3,4.8,0,,2025-11-16
+670,Route D,WH1,4.7,0,,2025-11-16
+492,Route A,WH2,6.6,0,,2025-11-16
+741,Route D,WH1,5.5,0,,2025-11-16
+680,Route B,WH2,4.4,83,Weather,2025-11-16
+866,Route A,WH1,4.0,42,Weather,2025-11-16
+766,Route A,WH3,4.6,0,,2025-11-16
+692,Route D,WH3,7.0,0,,2025-11-16
+706,Route D,WH3,4.2,41,Staff Shortage,2025-11-16
+132,Route A,WH1,5.5,0,,2025-11-16
+208,Route A,WH1,5.0,0,,2025-11-16
+568,Route D,WH3,5.6,70,Staff Shortage,2025-11-16
+777,Route D,WH3,5.3,71,Weather,2025-11-16
+377,Route C,WH3,4.3,0,,2025-11-16
+480,Route B,WH3,4.0,60,Mechanical Issue,2025-11-16
+961,Route C,WH1,6.1,0,,2025-11-16
+167,Route B,WH2,6.8,0,,2025-11-16
+597,Route A,WH3,5.1,0,,2025-11-16
+408,Route B,WH3,5.9,0,,2025-11-16
+221,Route B,WH3,6.5,22,Staff Shortage,2025-11-17
+434,Route D,WH2,7.0,0,,2025-11-17
+504,Route A,WH1,5.2,86,Traffic,2025-11-17
+527,Route D,WH2,4.3,12,Traffic,2025-11-17
+553,Route A,WH1,5.0,0,,2025-11-17
+918,Route C,WH1,3.1,0,,2025-11-17
+808,Route B,WH1,5.1,0,,2025-11-17
+963,Route C,WH1,4.7,0,,2025-11-17
+316,Route A,WH3,5.0,0,,2025-11-17
+668,Route A,WH3,6.7,0,,2025-11-17
+135,Route C,WH1,6.4,59,Traffic,2025-11-17
+350,Route A,WH1,5.0,31,Mechanical Issue,2025-11-17
+361,Route A,WH2,6.0,0,,2025-11-17
+556,Route D,WH1,5.4,27,Traffic,2025-11-17
+916,Route A,WH2,4.1,0,,2025-11-17
+852,Route B,WH1,5.3,32,Staff Shortage,2025-11-17
+802,Route D,WH2,5.2,37,Mechanical Issue,2025-11-17
+797,Route A,WH2,4.1,58,Traffic,2025-11-17
+283,Route B,WH3,6.4,28,Mechanical Issue,2025-11-17
+771,Route B,WH2,5.1,23,Weather,2025-11-17
+462,Route D,WH1,4.6,57,Weather,2025-11-17
+344,Route C,WH1,3.7,0,,2025-11-17
+425,Route D,WH1,3.2,0,,2025-11-17
+962,Route D,WH2,5.3,0,,2025-11-17
+661,Route A,WH1,3.1,0,,2025-11-17
+469,Route A,WH3,5.1,57,Traffic,2025-11-17
+894,Route D,WH1,5.1,58,Staff Shortage,2025-11-17
+49,Route B,WH2,3.7,0,,2025-11-17
+752,Route B,WH3,3.3,51,Weather,2025-11-17
+860,Route C,WH1,4.5,0,,2025-11-17
+831,Route D,WH1,3.2,0,,2025-11-17
+891,Route A,WH3,4.1,0,,2025-11-17
+786,Route D,WH3,3.3,0,,2025-11-17
+563,Route B,WH1,6.0,0,,2025-11-17
+354,Route D,WH2,6.4,19,Traffic,2025-11-17
+817,Route D,WH1,5.2,28,Staff Shortage,2025-11-18
+77,Route D,WH2,5.0,46,Traffic,2025-11-18
+746,Route C,WH3,4.8,51,Traffic,2025-11-18
+3,Route D,WH1,4.9,0,,2025-11-18
+926,Route D,WH3,6.3,26,Mechanical Issue,2025-11-18
+201,Route B,WH2,5.2,66,Traffic,2025-11-18
+545,Route B,WH3,3.9,0,,2025-11-18
+345,Route A,WH1,4.9,0,,2025-11-18
+890,Route A,WH3,3.7,0,,2025-11-18
+219,Route B,WH1,6.8,60,Staff Shortage,2025-11-18
+262,Route C,WH3,6.3,50,Mechanical Issue,2025-11-18
+183,Route C,WH3,5.7,68,Traffic,2025-11-18
+942,Route D,WH1,6.7,0,,2025-11-18
+908,Route B,WH3,5.7,8,Weather,2025-11-18
+765,Route A,WH2,5.5,53,Traffic,2025-11-18
+892,Route B,WH2,4.1,21,Traffic,2025-11-18
+634,Route C,WH3,3.3,0,,2025-11-18
+172,Route B,WH1,6.6,0,,2025-11-18
+217,Route D,WH1,6.3,73,Weather,2025-11-18
+353,Route A,WH2,6.0,0,,2025-11-18
+684,Route C,WH3,3.2,0,,2025-11-18
+878,Route A,WH1,5.2,87,Weather,2025-11-18
+471,Route D,WH3,3.2,64,Weather,2025-11-18
+454,Route D,WH3,6.9,0,,2025-11-18
+200,Route B,WH3,6.6,73,Traffic,2025-11-18
+738,Route D,WH1,4.3,0,,2025-11-18
+235,Route A,WH1,6.2,72,Traffic,2025-11-18
+941,Route D,WH3,4.2,0,,2025-11-18
+608,Route A,WH1,6.9,0,,2025-11-18
+321,Route D,WH3,6.8,0,,2025-11-18
+433,Route B,WH1,3.1,0,,2025-11-18
+900,Route A,WH2,3.6,0,,2025-11-18
+191,Route D,WH2,7.0,51,Mechanical Issue,2025-11-18
+667,Route D,WH2,6.4,0,,2025-11-18
+567,Route D,WH2,5.2,0,,2025-11-19
+664,Route D,WH3,5.4,75,Staff Shortage,2025-11-19
+119,Route A,WH3,5.7,0,,2025-11-19
+215,Route C,WH3,5.0,66,Traffic,2025-11-19
+118,Route A,WH1,3.1,0,,2025-11-19
+636,Route D,WH3,6.5,57,Weather,2025-11-19
+675,Route B,WH2,5.0,0,,2025-11-19
+497,Route D,WH2,3.9,28,Staff Shortage,2025-11-19
+955,Route A,WH3,4.6,0,,2025-11-19
+51,Route C,WH1,6.1,6,Staff Shortage,2025-11-19
+428,Route C,WH3,3.7,22,Weather,2025-11-19
+570,Route B,WH1,5.6,41,Traffic,2025-11-19
+857,Route D,WH1,3.8,46,Traffic,2025-11-19
+136,Route D,WH2,5.3,23,Mechanical Issue,2025-11-19
+214,Route D,WH2,6.0,0,,2025-11-19
+459,Route A,WH2,6.7,0,,2025-11-19
+946,Route D,WH1,6.5,0,,2025-11-19
+910,Route C,WH3,4.8,38,Weather,2025-11-19
+549,Route C,WH2,3.5,0,,2025-11-19
+515,Route C,WH2,3.9,21,Staff Shortage,2025-11-19
+632,Route C,WH2,3.1,0,,2025-11-19
+999,Route C,WH3,6.2,33,Traffic,2025-11-19
+897,Route B,WH1,5.8,41,Traffic,2025-11-19
+251,Route C,WH2,5.6,88,Traffic,2025-11-19
+306,Route B,WH3,3.7,0,,2025-11-19
+174,Route B,WH3,6.7,68,Mechanical Issue,2025-11-19
+552,Route A,WH1,5.3,35,Mechanical Issue,2025-11-19
+669,Route A,WH3,3.0,48,Mechanical Issue,2025-11-19
+300,Route D,WH1,5.1,62,Traffic,2025-11-19
+322,Route D,WH2,4.9,30,Staff Shortage,2025-11-19
+880,Route C,WH2,6.9,0,,2025-11-19
+250,Route C,WH1,4.6,7,Weather,2025-11-19
+758,Route B,WH3,5.0,39,Staff Shortage,2025-11-19
+726,Route A,WH3,4.8,37,Weather,2025-11-19
+598,Route D,WH2,4.9,40,Weather,2025-11-19
+1000,Route D,WH1,3.7,0,,2025-11-19
+481,Route D,WH1,3.2,58,Mechanical Issue,2025-11-19
+31,Route B,WH2,6.6,85,Weather,2025-11-19
+157,Route B,WH3,6.8,0,,2025-11-19
+55,Route B,WH1,5.3,65,Staff Shortage,2025-11-19
+587,Route A,WH2,3.5,0,,2025-11-19
+393,Route B,WH3,5.9,0,,2025-11-19
+162,Route A,WH2,4.9,87,Mechanical Issue,2025-11-19
+967,Route B,WH1,6.4,59,Weather,2025-11-19
+293,Route D,WH1,5.3,86,Mechanical Issue,2025-11-19
+268,Route C,WH1,6.6,0,,2025-11-20
+919,Route C,WH2,5.6,52,Staff Shortage,2025-11-20
+943,Route C,WH3,6.7,47,Mechanical Issue,2025-11-20
+496,Route C,WH2,3.1,61,Weather,2025-11-20
+373,Route D,WH2,6.0,0,,2025-11-20
+243,Route B,WH3,4.4,0,,2025-11-20
+835,Route B,WH2,5.7,48,Traffic,2025-11-20
+44,Route C,WH2,5.8,71,Traffic,2025-11-20
+609,Route D,WH2,5.6,0,,2025-11-20
+43,Route D,WH1,6.6,24,Weather,2025-11-20
+564,Route B,WH2,4.6,0,,2025-11-20
+452,Route C,WH3,3.2,84,Staff Shortage,2025-11-20
+909,Route C,WH1,5.4,0,,2025-11-20
+233,Route B,WH1,6.2,24,Traffic,2025-11-20
+179,Route D,WH2,6.0,33,Weather,2025-11-20
+823,Route D,WH3,4.0,88,Staff Shortage,2025-11-20
+439,Route C,WH3,3.1,7,Staff Shortage,2025-11-20
+381,Route A,WH1,6.3,5,Staff Shortage,2025-11-20
+862,Route A,WH1,6.7,61,Staff Shortage,2025-11-20
+975,Route A,WH2,3.2,0,,2025-11-20
+122,Route C,WH2,5.1,32,Mechanical Issue,2025-11-20
+24,Route C,WH3,6.8,0,,2025-11-20
+984,Route C,WH3,4.8,37,Traffic,2025-11-20
+297,Route A,WH1,5.7,23,Weather,2025-11-20
+88,Route D,WH1,4.0,12,Staff Shortage,2025-11-20
+971,Route C,WH1,4.8,79,Staff Shortage,2025-11-20
+477,Route A,WH1,4.7,49,Staff Shortage,2025-11-20
+578,Route D,WH2,4.4,46,Weather,2025-11-21
+538,Route C,WH1,7.0,0,,2025-11-21
+61,Route A,WH1,5.4,0,,2025-11-21
+188,Route D,WH1,4.4,33,Weather,2025-11-21
+169,Route C,WH2,3.2,0,,2025-11-21
+457,Route B,WH1,6.2,8,Mechanical Issue,2025-11-21
+185,Route D,WH3,6.8,0,,2025-11-21
+204,Route D,WH3,4.4,62,Traffic,2025-11-21
+420,Route D,WH2,6.4,0,,2025-11-21
+90,Route A,WH3,5.6,39,Traffic,2025-11-21
+710,Route A,WH3,4.8,12,Traffic,2025-11-21
+438,Route A,WH2,6.3,49,Mechanical Issue,2025-11-21
+150,Route B,WH3,3.7,0,,2025-11-21
+547,Route A,WH1,6.9,85,Staff Shortage,2025-11-21
+904,Route C,WH3,4.0,0,,2025-11-21
+643,Route C,WH1,5.9,0,,2025-11-21
+502,Route B,WH1,4.6,88,Staff Shortage,2025-11-21
+637,Route C,WH3,5.3,60,Traffic,2025-11-21
+716,Route D,WH3,4.2,0,,2025-11-21
+266,Route B,WH1,5.9,0,,2025-11-21
+512,Route D,WH1,6.5,69,Mechanical Issue,2025-11-21
+780,Route B,WH2,6.8,8,Mechanical Issue,2025-11-21
+625,Route D,WH1,4.2,0,,2025-11-21
+456,Route A,WH2,5.5,0,,2025-11-21
+140,Route A,WH2,4.1,0,,2025-11-21
+305,Route C,WH1,3.8,0,,2025-11-21
+767,Route D,WH2,4.8,57,Weather,2025-11-22
+33,Route C,WH1,5.7,61,Mechanical Issue,2025-11-22
+709,Route A,WH2,3.2,0,,2025-11-22
+315,Route D,WH2,4.1,34,Traffic,2025-11-22
+247,Route A,WH1,4.0,59,Weather,2025-11-22
+672,Route D,WH1,5.0,77,Staff Shortage,2025-11-22
+920,Route D,WH2,6.6,0,,2025-11-22
+673,Route A,WH3,5.0,51,Traffic,2025-11-22
+911,Route A,WH3,4.8,0,,2025-11-22
+778,Route C,WH2,6.2,0,,2025-11-22
+475,Route A,WH2,4.7,0,,2025-11-22
+48,Route A,WH1,6.3,0,,2025-11-22
+600,Route A,WH2,5.9,55,Traffic,2025-11-22
+997,Route D,WH2,3.4,0,,2025-11-22
+186,Route C,WH1,4.9,20,Weather,2025-11-22
+858,Route B,WH2,5.5,0,,2025-11-22
+384,Route D,WH2,5.9,90,Staff Shortage,2025-11-22
+253,Route A,WH3,4.0,0,,2025-11-22
+806,Route D,WH3,3.2,36,Staff Shortage,2025-11-22
+368,Route A,WH1,3.3,66,Staff Shortage,2025-11-22
+331,Route D,WH3,5.6,40,Weather,2025-11-22
+742,Route B,WH3,4.0,0,,2025-11-22
+440,Route C,WH1,4.8,58,Traffic,2025-11-22
+417,Route A,WH1,5.5,10,Traffic,2025-11-22
+864,Route D,WH3,6.5,14,Mechanical Issue,2025-11-22
+544,Route B,WH3,4.3,0,,2025-11-22
+819,Route B,WH1,6.8,0,,2025-11-22
+535,Route B,WH1,5.5,0,,2025-11-22
+460,Route C,WH2,4.0,6,Staff Shortage,2025-11-22
+147,Route A,WH3,6.9,55,Mechanical Issue,2025-11-22
+391,Route D,WH2,6.7,11,Traffic,2025-11-22
+992,Route B,WH1,3.2,83,Staff Shortage,2025-11-23
+422,Route B,WH1,4.0,0,,2025-11-23
+756,Route B,WH2,6.2,0,,2025-11-23
+523,Route A,WH2,5.8,55,Weather,2025-11-23
+18,Route A,WH3,4.1,62,Weather,2025-11-23
+296,Route A,WH2,4.0,0,,2025-11-23
+278,Route C,WH2,6.7,0,,2025-11-23
+869,Route B,WH2,6.9,69,Weather,2025-11-23
+380,Route A,WH1,3.2,0,,2025-11-23
+241,Route A,WH1,6.1,51,Mechanical Issue,2025-11-23
+877,Route C,WH2,3.0,0,,2025-11-23
+91,Route A,WH1,7.0,0,,2025-11-23
+629,Route C,WH3,4.0,14,Mechanical Issue,2025-11-23
+747,Route D,WH3,6.8,0,,2025-11-23
+853,Route A,WH2,3.0,0,,2025-11-23
+870,Route C,WH2,3.5,60,Staff Shortage,2025-11-23
+346,Route D,WH3,4.0,24,Weather,2025-11-23
+912,Route C,WH3,4.3,48,Mechanical Issue,2025-11-23
+821,Route A,WH2,6.5,0,,2025-11-23
+623,Route D,WH1,5.6,75,Weather,2025-11-23
+498,Route A,WH2,4.7,0,,2025-11-23
+698,Route B,WH3,5.8,0,,2025-11-23
+149,Route C,WH2,3.9,44,Staff Shortage,2025-11-23
+732,Route B,WH2,6.6,25,Weather,2025-11-23
+605,Route C,WH3,6.8,54,Mechanical Issue,2025-11-23
+50,Route B,WH2,6.0,83,Staff Shortage,2025-11-23
+128,Route B,WH2,4.8,0,,2025-11-23
+388,Route A,WH3,5.4,59,Weather,2025-11-23
+37,Route B,WH2,6.1,0,,2025-11-24
+161,Route C,WH1,6.9,0,,2025-11-24
+980,Route A,WH2,5.4,32,Mechanical Issue,2025-11-24
+645,Route A,WH1,6.9,0,,2025-11-24
+827,Route D,WH2,3.2,12,Traffic,2025-11-24
+261,Route A,WH1,6.1,0,,2025-11-24
+507,Route A,WH3,5.1,40,Staff Shortage,2025-11-24
+488,Route A,WH1,4.9,0,,2025-11-24
+87,Route D,WH1,4.8,56,Staff Shortage,2025-11-24
+825,Route C,WH1,6.0,0,,2025-11-24
+798,Route B,WH1,4.5,76,Traffic,2025-11-24
+281,Route C,WH2,6.4,17,Weather,2025-11-24
+832,Route C,WH1,5.0,0,,2025-11-24
+724,Route A,WH2,4.7,15,Traffic,2025-11-24
+884,Route D,WH3,5.8,0,,2025-11-24
+688,Route B,WH3,6.4,29,Weather,2025-11-24
+818,Route D,WH3,6.0,41,Mechanical Issue,2025-11-24
+503,Route B,WH2,6.4,0,,2025-11-24
+392,Route A,WH1,5.2,16,Weather,2025-11-24
+639,Route D,WH3,4.5,27,Weather,2025-11-24
+34,Route C,WH2,6.3,22,Mechanical Issue,2025-11-24
+644,Route B,WH3,5.1,0,,2025-11-24
+220,Route B,WH3,5.7,0,,2025-11-24
+528,Route C,WH2,6.7,66,Weather,2025-11-24
+856,Route A,WH1,4.2,0,,2025-11-24
+902,Route D,WH3,6.4,0,,2025-11-24
+677,Route D,WH1,4.3,0,,2025-11-24
+703,Route D,WH1,5.6,18,Staff Shortage,2025-11-24
+872,Route B,WH2,5.0,0,,2025-11-24
+68,Route B,WH2,6.5,0,,2025-11-24
+558,Route C,WH1,4.1,19,Traffic,2025-11-24
+308,Route A,WH3,6.5,0,,2025-11-24
+358,Route D,WH1,3.6,15,Weather,2025-11-24
+29,Route A,WH3,4.9,20,Mechanical Issue,2025-11-24
+165,Route B,WH3,4.4,0,,2025-11-24
+787,Route C,WH1,5.0,36,Staff Shortage,2025-11-24
+814,Route A,WH3,3.4,0,,2025-11-24
+285,Route D,WH3,6.3,0,,2025-11-24
+585,Route A,WH2,4.8,0,,2025-11-25
+486,Route D,WH2,5.0,0,,2025-11-25
+715,Route C,WH1,5.1,0,,2025-11-25
+599,Route C,WH1,3.5,0,,2025-11-25
+75,Route D,WH2,6.1,0,,2025-11-25
+307,Route A,WH2,3.7,0,,2025-11-25
+988,Route A,WH2,3.3,55,Traffic,2025-11-25
+700,Route D,WH3,6.3,49,Staff Shortage,2025-11-25
+615,Route C,WH3,6.7,50,Staff Shortage,2025-11-25
+944,Route B,WH3,3.3,0,,2025-11-25
+657,Route C,WH2,6.2,18,Staff Shortage,2025-11-25
+936,Route C,WH1,6.0,37,Mechanical Issue,2025-11-25
+448,Route C,WH2,3.3,59,Traffic,2025-11-25
+881,Route C,WH3,5.2,0,,2025-11-25
+352,Route D,WH1,6.3,34,Mechanical Issue,2025-11-25
+861,Route A,WH3,3.4,83,Mechanical Issue,2025-11-25
+761,Route B,WH3,3.9,81,Weather,2025-11-25
+610,Route A,WH2,6.0,0,,2025-11-25
+236,Route B,WH2,6.5,0,,2025-11-25
+211,Route D,WH2,3.6,10,Staff Shortage,2025-11-25
+274,Route C,WH3,6.5,9,Mechanical Issue,2025-11-25
+803,Route C,WH3,5.6,0,,2025-11-25
+104,Route C,WH1,6.5,90,Mechanical Issue,2025-11-25
+829,Route D,WH3,5.6,89,Weather,2025-11-25
+983,Route D,WH2,4.3,44,Mechanical Issue,2025-11-25
+432,Route A,WH1,7.0,53,Staff Shortage,2025-11-25
+333,Route B,WH2,6.0,16,Weather,2025-11-25
+925,Route A,WH2,6.5,0,,2025-11-25
+659,Route D,WH2,6.2,9,Mechanical Issue,2025-11-25
+124,Route C,WH1,6.8,35,Staff Shortage,2025-11-25
+168,Route A,WH3,3.0,54,Traffic,2025-11-26
+175,Route D,WH1,6.0,79,Traffic,2025-11-26
+555,Route D,WH2,3.0,39,Staff Shortage,2025-11-26
+990,Route B,WH3,5.3,75,Traffic,2025-11-26
+67,Route D,WH3,4.7,0,,2025-11-26
+218,Route B,WH2,5.0,6,Weather,2025-11-26
+966,Route D,WH1,3.9,0,,2025-11-26
+956,Route C,WH1,5.2,72,Staff Shortage,2025-11-26
+731,Route B,WH3,5.1,86,Mechanical Issue,2025-11-26
+522,Route B,WH3,6.2,0,,2025-11-26
+411,Route B,WH3,5.0,0,,2025-11-26
+968,Route A,WH3,4.0,59,Weather,2025-11-26
+805,Route A,WH1,4.3,0,,2025-11-26
+665,Route D,WH2,3.6,11,Mechanical Issue,2025-11-26
+65,Route A,WH3,5.8,0,,2025-11-26
+335,Route A,WH1,5.6,0,,2025-11-26
+86,Route D,WH3,3.3,90,Staff Shortage,2025-11-26
+173,Route C,WH2,5.5,0,,2025-11-26
+182,Route A,WH3,3.3,35,Weather,2025-11-26
+109,Route B,WH2,3.4,87,Weather,2025-11-26
+404,Route A,WH1,5.4,0,,2025-11-26
+14,Route A,WH2,4.7,0,,2025-11-26
+334,Route D,WH1,6.2,0,,2025-11-26
+270,Route A,WH3,4.9,9,Weather,2025-11-26
+885,Route A,WH1,5.4,31,Traffic,2025-11-26
+35,Route D,WH1,5.7,64,Mechanical Issue,2025-11-26
+13,Route A,WH2,3.9,64,Traffic,2025-11-26
+743,Route C,WH2,3.4,36,Traffic,2025-11-26
+123,Route D,WH2,5.3,0,,2025-11-26
+601,Route B,WH2,6.6,27,Mechanical Issue,2025-11-26
+612,Route A,WH1,6.0,0,,2025-11-26
+70,Route A,WH2,6.1,78,Traffic,2025-11-26
+775,Route C,WH3,3.9,0,,2025-11-26
+804,Route D,WH2,4.0,82,Weather,2025-11-26
+426,Route A,WH1,6.6,38,Weather,2025-11-26
+935,Route A,WH1,3.9,50,Traffic,2025-11-26
+267,Route C,WH3,3.6,0,,2025-11-26
+901,Route C,WH3,4.7,0,,2025-11-27
+470,Route B,WH3,6.3,0,,2025-11-27
+799,Route D,WH3,4.1,39,Staff Shortage,2025-11-27
+927,Route D,WH2,5.2,44,Staff Shortage,2025-11-27
+952,Route D,WH3,6.1,0,,2025-11-27
+249,Route D,WH1,5.4,85,Mechanical Issue,2025-11-27
+198,Route A,WH1,6.1,15,Mechanical Issue,2025-11-27
+737,Route B,WH2,4.3,0,,2025-11-27
+915,Route B,WH1,5.9,11,Weather,2025-11-27
+776,Route A,WH3,3.3,0,,2025-11-27
+108,Route A,WH2,6.0,0,,2025-11-27
+424,Route D,WH2,5.2,32,Weather,2025-11-27
+366,Route B,WH2,5.4,31,Weather,2025-11-27
+759,Route A,WH2,5.0,62,Weather,2025-11-27
+468,Route B,WH2,6.4,0,,2025-11-27
+461,Route D,WH3,4.4,86,Weather,2025-11-27
+606,Route A,WH1,7.0,0,,2025-11-27
+844,Route B,WH3,6.0,0,,2025-11-27
+339,Route C,WH2,4.8,0,,2025-11-27
+155,Route C,WH3,6.1,58,Weather,2025-11-27
+702,Route C,WH1,3.6,0,,2025-11-27
+319,Route B,WH2,5.1,24,Mechanical Issue,2025-11-27
+133,Route A,WH2,6.5,0,,2025-11-27
+705,Route C,WH1,6.2,44,Mechanical Issue,2025-11-27
+551,Route D,WH1,4.5,27,Mechanical Issue,2025-11-27
+455,Route D,WH2,4.3,0,,2025-11-27
+30,Route B,WH3,6.5,36,Staff Shortage,2025-11-27
+207,Route C,WH2,4.1,0,,2025-11-27
+11,Route A,WH3,5.6,0,,2025-11-27
+526,Route B,WH3,6.7,23,Staff Shortage,2025-11-27
+244,Route D,WH2,4.0,0,,2025-11-28
+56,Route A,WH2,6.5,44,Staff Shortage,2025-11-28
+437,Route B,WH1,5.9,57,Mechanical Issue,2025-11-28
+159,Route D,WH2,6.7,12,Staff Shortage,2025-11-28
+258,Route D,WH3,6.4,0,,2025-11-28
+485,Route C,WH2,5.0,0,,2025-11-28
+931,Route B,WH3,3.8,0,,2025-11-28
+782,Route D,WH2,5.1,0,,2025-11-28
+115,Route B,WH1,5.8,0,,2025-11-28
+978,Route A,WH1,6.9,89,Traffic,2025-11-28
+154,Route D,WH2,4.6,23,Weather,2025-11-28
+467,Route D,WH3,5.6,0,,2025-11-28
+110,Route B,WH3,3.3,37,Weather,2025-11-28
+993,Route C,WH1,5.9,0,,2025-11-28
+574,Route B,WH3,5.4,0,,2025-11-28
+367,Route A,WH2,6.9,42,Staff Shortage,2025-11-28
+722,Route C,WH1,4.4,53,Mechanical Issue,2025-11-28
+298,Route B,WH3,4.0,0,,2025-11-28
+10,Route A,WH3,5.6,0,,2025-11-28
+130,Route D,WH3,3.3,0,,2025-11-28
+720,Route B,WH3,4.9,0,,2025-11-28
+590,Route D,WH3,6.4,0,,2025-11-28
+192,Route D,WH1,3.6,0,,2025-11-28
+822,Route A,WH1,5.8,0,,2025-11-28
+640,Route D,WH1,5.8,0,,2025-11-28
+81,Route B,WH2,6.7,0,,2025-11-28
+571,Route C,WH1,3.2,0,,2025-11-28
+63,Route C,WH3,4.3,0,,2025-11-28
+137,Route D,WH3,5.8,0,,2025-11-28
+234,Route C,WH1,5.6,0,,2025-11-28
+263,Route A,WH3,5.6,48,Staff Shortage,2025-11-28
+164,Route A,WH3,5.2,40,Traffic,2025-11-29
+588,Route A,WH3,5.7,0,,2025-11-29
+907,Route B,WH1,3.1,0,,2025-11-29
+889,Route A,WH1,4.0,83,Weather,2025-11-29
+948,Route C,WH2,6.6,12,Traffic,2025-11-29
+194,Route D,WH1,3.1,49,Weather,2025-11-29
+112,Route B,WH3,3.6,0,,2025-11-29
+152,Route C,WH1,3.6,35,Weather,2025-11-29
+401,Route B,WH2,3.9,29,Mechanical Issue,2025-11-29
+506,Route C,WH3,6.6,0,,2025-11-29
+120,Route C,WH2,6.1,0,,2025-11-29

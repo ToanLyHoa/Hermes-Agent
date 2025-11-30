@@ -1,0 +1,42 @@
+[
+    {
+        "prompt": "Show total delayed shipments by delay reason.",
+        "code": "df[df['delay_minutes'] > 0].groupby('delay_reason').size()"
+    },
+    {
+        "prompt": "Which route has the highest average delivery time?",
+        "code": "df.groupby('route')['delivery_time'].mean().idxmax()"
+    },
+    {
+        "prompt": "What is the average delay for each route?",
+        "code": "df.groupby('route')['delay_minutes'].mean()"
+    },
+    {
+        "prompt": "What is the average delivery time for each warehouse?",
+        "code": "df.groupby('warehouse')['delivery_time'].mean()"
+    },
+    {
+        "prompt": "How many orders experienced a delay (delay_minutes > 0)?",
+        "code": "(df['delay_minutes'] > 0).sum()"
+    },
+    {
+        "prompt": "Which delay reason appears most frequently?",
+        "code": "df['delay_reason'].value_counts().idxmax()"
+    },
+    {
+        "prompt": "What percentage of orders have zero delay?",
+        "code": "(df['delay_minutes'] == 0).mean() * 100"
+    },
+    {
+        "prompt": "What is the average delay for each delay reason (excluding NaN)?",
+        "code": "df.dropna(subset=['delay_reason']).groupby('delay_reason')['delay_minutes'].mean()"
+    },
+    {
+        "prompt": "Which route has the highest total delay minutes?",
+        "code": "df.groupby('route')['delay_minutes'].sum().idxmax()"
+    },
+    {
+        "prompt": "What is the average delay for each date?",
+        "code": "df.groupby('date')['delay_minutes'].mean()"
+    }
+]
