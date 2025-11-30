@@ -26,7 +26,9 @@ ASSISTANT_AVATAR = "https://placehold.co/40x40/808080/ffffff?text=A"
 
 def initialize_agent_client() -> HermesAgent:
 
-    hermes_agent = HermesAgent(csv_path="data/shipment_1000.csv")
+    hermes_agent = HermesAgent(
+        csv_path=os.getenv("DATA_PATH", "data/shipment_1000.csv")
+    )
     return hermes_agent
 
 
