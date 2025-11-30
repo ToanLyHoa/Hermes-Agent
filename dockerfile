@@ -4,25 +4,17 @@ FROM python:3.11-slim
 # Set the working directory
 WORKDIR /app
 
-# Install system dependencies and pip
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
-    && apt-get clean \
-    && rm -rf /var/lib/apt/lists/*
-
 # Copy pyproject.toml to the container
-COPY pyproject.toml .
+COPY . .
 
 # Install dependencies using pip
-RUN pip install --upgrade pip \
-    && pip install uv \
+RUN pip install uv \
     && uv sync
-
-# Copy the application code
-COPY . .
 
 # Expose the default Streamlit port
 EXPOSE 8501
 
+# RUN source .venv/bin/activate
+
 # Set the command to run the Streamlit app
-CMD ["streamlit", "run", "main.py"]
+CMD ["uv", "run", "streamlit", "run", "main.py"]
